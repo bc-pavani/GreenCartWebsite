@@ -6,30 +6,26 @@ This project was created as part of my MERN Stack learning journey after complet
 
 ---
 
-## 🚀 Live Preview
-
-(Add GitHub Pages link here)
-
----
-
 ## 📸 Screenshots
 
 ### Home Page
-<img width="1837" height="390" alt="image" src="https://github.com/user-attachments/assets/29fef051-3d5a-4bfc-b83e-444212c02e9e" />
+
+<img width="1897" height="892" alt="image" src="https://github.com/user-attachments/assets/8ed8fb8a-91a8-4473-aac1-6f6fe417025f" />
 
 
 ### Categories
-<img width="1758" height="622" alt="image" src="https://github.com/user-attachments/assets/66303eb4-3c84-4e51-9e74-06da32f23e8c" />
+
+<img width="1803" height="403" alt="image" src="https://github.com/user-attachments/assets/b1526a27-a369-4bd8-8dc2-72e6606df5f3" />
 
 
 ### Best Sellers
 
-<img width="1888" height="527" alt="image" src="https://github.com/user-attachments/assets/f875c941-2a43-40d3-be23-caea7292524b" />
+<img width="1738" height="656" alt="image" src="https://github.com/user-attachments/assets/773024a7-41b9-4a6f-9175-ebfdfa7140cc" />
 
 
 ### Footer
 
-![Uploading image.png…]()
+<img width="1870" height="870" alt="image" src="https://github.com/user-attachments/assets/ae8987b5-f76f-43e3-bf36-0b83cfd7a1b2" />
 
 
 ---
