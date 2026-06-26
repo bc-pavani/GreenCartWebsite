@@ -46,7 +46,7 @@
     width:100%;
     height:500px;
     margin-top:50px;
-    background-image: url('C:/Users/Pavani/OneDrive/Desktop/BootStrap/project/img/green-cart-img.png');
+    background-image: url('../img/green-cart-img.png');
     background-size: cover;
 }
 .nav-bar-1{
